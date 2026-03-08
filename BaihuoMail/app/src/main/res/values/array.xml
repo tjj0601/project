@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="type">
+        <item >日用</item>
+        <item >服装</item>
+        <item >数码</item>
+        <item >美食</item>
+        <item >护肤</item>
+        <item >酒水</item>
+    </string-array>
+</resources>
